@@ -1,0 +1,563 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/"
+     xml:base="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/containsSong -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/containsSong">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Playlist"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/followsArtist -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/followsArtist">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/hasGenre -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/hasGenre">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/hasPlaylist -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/hasPlaylist">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Playlist"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/hasSong -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/hasSong">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/performedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/performedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/performs"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/performs -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/performs">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/relatedArtist -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/relatedArtist">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/subGenreOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/subGenreOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/subscribesToPlan -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/subscribesToPlan">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/SubscriptionPlan"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/albumTitle -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/albumTitle">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/artistName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/artistName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/durationSeconds -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/durationSeconds">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/email -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/email">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/genreName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/genreName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/monthlyPrice -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/monthlyPrice">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/SubscriptionPlan"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/playlistName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/playlistName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Playlist"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/releaseYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/releaseYear">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/songTitle -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/songTitle">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/username -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/username">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/hasSong"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Playlist"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/SubscriptionPlan"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/FreeListener -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/FreeListener">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/subscribesToPlan"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/FreePlan"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/PremiumListener"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre"/>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/subscribesToPlan"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/SubscriptionPlan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Playlist -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Playlist"/>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/PremiumListener -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/PremiumListener">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/subscribesToPlan"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/PremiumPlan"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/performedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/SubscriptionPlan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/SubscriptionPlan"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/AhYaLeil -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/AhYaLeil">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+        <hasGenre rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/EgyptianPop"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Sherine"/>
+        <durationSeconds rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">240</durationSeconds>
+        <songTitle>Ah Ya Leil</songTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album"/>
+        <hasSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/CairoNightsMix"/>
+        <hasSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/TamallyMaak"/>
+        <albumTitle>Cairo Nights Collection</albumTitle>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2020</releaseYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album"/>
+        <hasSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/AhYaLeil"/>
+        <hasSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/LayaliSession"/>
+        <albumTitle>Layali Collection</albumTitle>
+        <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</releaseYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/AmrDiab -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/AmrDiab">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist"/>
+        <relatedArtist rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Sherine"/>
+        <artistName>Amr Diab</artistName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/ArabicPop -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/ArabicPop">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre"/>
+        <subGenreOf rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Pop"/>
+        <genreName>Arabic Pop</genreName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/CairoNightsMix -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/CairoNightsMix">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+        <hasGenre rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/EgyptianPop"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/AmrDiab"/>
+        <durationSeconds rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3100</durationSeconds>
+        <songTitle>Cairo Nights (Extended Mix)</songTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/EgyptianPop -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/EgyptianPop">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre"/>
+        <subGenreOf rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/ArabicPop"/>
+        <genreName>Egyptian Pop</genreName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/ExactlyOneHour -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/ExactlyOneHour">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Playlist"/>
+        <containsSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/AhYaLeil"/>
+        <containsSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/CairoNightsMix"/>
+        <containsSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/TamallyMaak"/>
+        <playlistName>Exactly One Hour</playlistName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/FreePlan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/FreePlan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/SubscriptionPlan"/>
+        <owl:differentFrom rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/PremiumPlan"/>
+        <monthlyPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.00</monthlyPrice>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/LayaliSession -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/LayaliSession">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+        <hasGenre rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/ArabicPop"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Sherine"/>
+        <durationSeconds rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">420</durationSeconds>
+        <songTitle>Layali (Live Session)</songTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/MyFavorites -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/MyFavorites">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Playlist"/>
+        <containsSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/AhYaLeil"/>
+        <containsSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/CairoNightsMix"/>
+        <containsSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/LayaliSession"/>
+        <containsSong rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/TamallyMaak"/>
+        <playlistName>My Favorites</playlistName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Pop -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Pop">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre"/>
+        <genreName>Pop</genreName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/PremiumPlan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/PremiumPlan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/SubscriptionPlan"/>
+        <monthlyPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">79.99</monthlyPrice>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Sherine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Sherine">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Artist"/>
+        <artistName>Sherine</artistName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/TamallyMaak -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/TamallyMaak">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+        <hasGenre rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/ArabicPop"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/AmrDiab"/>
+        <durationSeconds rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">260</durationSeconds>
+        <songTitle>Tamally Maak</songTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/User01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/User01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+        <followsArtist rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/AmrDiab"/>
+        <hasPlaylist rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/MyFavorites"/>
+        <subscribesToPlan rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/PremiumPlan"/>
+        <email>user01@example.com</email>
+        <username>user01</username>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/User02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/User02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+        <followsArtist rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Sherine"/>
+        <hasPlaylist rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/ExactlyOneHour"/>
+        <subscribesToPlan rdf:resource="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/FreePlan"/>
+        <email>user02@example.com</email>
+        <username>user02</username>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Album"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Genre"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Listener"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Playlist"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/Song"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/zeinabahmed/ontologies/2026/10/untitled-ontology-3/SubscriptionPlan"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
