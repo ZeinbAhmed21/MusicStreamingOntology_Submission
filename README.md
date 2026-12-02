@@ -1,5 +1,9 @@
 # Music Streaming Service Ontology
 
+<p><img src="https://img.shields.io/badge/OWL-5A2CA0?style=flat-square&labelColor=2b2b2b" alt="OWL">
+<img src="https://img.shields.io/badge/Prot%C3%A9g%C3%A9-2D6A4F?style=flat-square&labelColor=2b2b2b" alt="Prot%C3%A9g%C3%A9">
+<img src="https://img.shields.io/badge/Knowledge%20Representation-4b5563?style=flat-square&labelColor=2b2b2b" alt="Knowledge Representation"></p>
+
 An OWL ontology for a music streaming service, built in Protégé for the **Knowledge Base Management** final project.
 
 The model answers three questions: which songs belong to an artist, how genres relate to each other, and which playlists run longer than an hour.
